@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - The Growth Career Institute</title>
+    <meta name="description" content="Learn about The Growth Career Institute - our mission, vision, history, and why we are the best choice for your child's education.">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏫</text></svg>">
+</head>
+<body>
+
+    <!-- ===== PRELOADER ===== -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="school-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>The Growth Career Institute</h3>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> +91 9046242537</span>
+                        <span><i class="fas fa-envelope"></i> growthcareerinstitute@gmail.com</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Badanpur,Baliya Nawabganj,Malda, West Bengal</span>
+                    </div>
+                </div>
+                <div class="col-md-5 text-end">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg main-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="/public/TGCI LOGO.png" alt="School Logo" class="logo-img">
+                <div class="school-name">The Growth Career Institute<small>Grow Your Knowledge and Wisdom</small></div>
+            </a>
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-2" onclick="toggleTheme()" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+                <div class="language-switcher me-2 d-none d-md-flex">
+                    <button class="lang-btn active" data-lang="en" onclick="translatePage('en')" data-key="lang-en">EN</button>
+                    <button class="lang-btn" data-lang="bn" onclick="translatePage('bn')" data-key="lang-bn">BN</button>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><i class="fas fa-bars"></i></button>
+            </div>
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav-home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html" data-key="nav-about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="academics.html" data-key="nav-academics">Academics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="notice.html" data-key="nav-notice">Notice</a></li>
+                    <li class="nav-item"><a class="nav-link" href="teachers.html" data-key="nav-teachers">Teachers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html" data-key="nav-gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-key="nav-contact">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link admission-btn" href="contact.html" data-key="admission-btn">Admission Open</a></li>
+                </ul>
+                <div class="language-switcher d-md-none mt-2 justify-content-center">
+                    <button class="lang-btn active" data-lang="en" onclick="translatePage('en')" data-key="lang-en">EN</button>
+                    <button class="lang-btn" data-lang="bn" onclick="translatePage('bn')" data-key="lang-bn">BN</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE BANNER ===== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 data-key="about-title">About Us</h1>
+            <div class="breadcrumb-custom" data-key="about-breadcrumb">Home / About Us</div>
+        </div>
+    </section>
+
+    <!-- ===== SCHOOL INTRODUCTION ===== -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="welcome-img">
+                        <img src="/gallery/missionfront.jpg" alt="School Building">
+                        <div class="experience-badge"><span>28+</span>Years</div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="welcome-text">
+                        <h3 data-key="about-title">About Us</h3>
+                        <p data-key="about-intro">Our educational journey began in 2022 with a coaching center established with only 17 students and 5 dedicated teachers. With quality education and continuous improvement, the institution earned the trust of students and parents.</p>
+                        <p>In 2024, our school was officially established with 26 students and 9 qualified teachers, focusing on academic excellence, discipline, and moral values. In 2025, we expanded by establishing a modern campus with smart classrooms, advanced facilities, and a safe learning environment. During the same year, a well-managed hostel was introduced to provide comfortable accommodation, nutritious meals, study support, and proper supervision for students from distant areas.</p>
+                        <p>In 2026, separate campuses for boys and girls were established to ensure better discipline, safety, focused learning, and academic development. Today, our institution continues to provide quality education and holistic development, shaping students into confident, responsible, and successful individuals.</p>               
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MISSION & VISION ===== -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="mission-card">
+                        <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+                        <h4 data-key="mission-title">Our Mission</h4>
+                        <p data-key="mission-desc">To provide a comprehensive and inclusive education that fosters academic excellence, critical thinking, and character development.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="mission-card">
+                        <div class="mv-icon"><i class="fas fa-eye"></i></div>
+                        <h4 data-key="vision-title">Our Vision</h4>
+                        <p data-key="vision-desc">To be a leading educational institution that produces globally competent, socially responsible, and ethically grounded individuals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SCHOOL HISTORY ===== -->
+    <section>
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="history-title">Our History</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content d-flex align-items-start gap-3">
+                        <img src="/gallery/student.jpg" alt="Coaching Center" class="timeline-img rounded-3 flex-shrink-0" style="width: 100px; height: 80px; object-fit: cover;">
+                        <div>
+                            <span class="timeline-date">2022</span>
+                            <h4 data-key="history-1">Coaching Center Established</h4>
+                            <p data-key="history-1-desc">Our coaching center was established with just 17 students and 5 teachers.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content d-flex align-items-start gap-3">
+                        <img src="/gallery/missionfront.jpg" alt="School Established" class="timeline-img rounded-3 flex-shrink-0" style="width: 100px; height: 80px; object-fit: cover;">
+                        <div>
+                            <span class="timeline-date">2024</span>
+                            <h4 data-key="history-2">School Established</h4>
+                            <p data-key="history-2-desc">Our institution was established with just 26 students and 9 teachers.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content d-flex align-items-start gap-3">
+                        <img src="/gallery/maincampusfoundation.jpg" alt="New Campus" class="timeline-img rounded-3 flex-shrink-0" style="width: 100px; height: 80px; object-fit: cover;">
+                        <div>
+                            <span class="timeline-date">2025</span>
+                            <h4 data-key="history-3">New Campus Established</h4>
+                            <p data-key="history-3-desc">Our new campus is established with modern facilities, quality education, smart classrooms, safe environment, and dedicated teachers for student success.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content d-flex align-items-start gap-3">
+                        <img src="/public/schoolphoto/IMG_20250525_130907250_HDR.jpg" alt="Separate Campuses" class="timeline-img rounded-3 flex-shrink-0" style="width: 100px; height: 80px; object-fit: cover;">
+                        <div>
+                            <span class="timeline-date">2026</span>
+                            <h4 data-key="history-4">Separate Campuses for Boys and Girls</h4>
+                            <p data-key="history-4-desc">Separate campuses for boys and girls ensure focused learning, discipline, safety, comfort, and better academic development in a supportive environment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRINCIPAL MESSAGE ===== -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="principal-title">Principal's Message</h2>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="principal-card">
+                        <img src="/TEACHER/ASRAFUL.jpeg" alt="Principal">
+                    </div>
+                </div>
+                <div class="col-lg-8" data-aos="fade-left">
+                    <div class="principal-card">
+                        <div class="quote-mark"><i class="fas fa-quote-left"></i></div>
+                        <p data-key="principal-desc">Welcome to our school! At our institution, we believe in nurturing every student's potential. Our dedicated faculty, comprehensive curriculum, and supportive environment create the perfect foundation for academic and personal growth. Together, we build not just successful students, but responsible global citizens.</p>
+                        <h5 class="text-navy mt-4" data-key="principal-name">Mr. Asraful Hoque</h5>
+                        <p class="text-sky-blue fw-500" data-key="principal-pos">Principal & President</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section>
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 data-key="why-choose-title">Why Choose Us</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-user-graduate"></i></div>
+                        <h5 data-key="why-1">Experienced Faculty</h5>
+                        <p data-key="why-1-desc">Our teachers are highly qualified with years of experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-building"></i></div>
+                        <h5 data-key="why-2">Modern Infrastructure</h5>
+                        <p data-key="why-2-desc">Smart classrooms, labs, and sports facilities.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h5 data-key="why-3">Holistic Education</h5>
+                        <p data-key="why-3-desc">Focus on academics, sports, arts, and character.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-globe"></i></div>
+                        <h5 data-key="why-4">Global Perspective</h5>
+                        <p data-key="why-4-desc">International curriculum and exchange programs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h5 data-key="why-5">Safe & Secure Campus</h5>
+                        <p data-key="why-5-desc">24/7 security, CCTV surveillance, and a safe learning environment for all students.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-bus"></i></div>
+                        <h5 data-key="why-6">Transport Facility</h5>
+                        <p data-key="why-6-desc">Well-maintained bus service covering all major routes for safe student transportation.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="700">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h5 data-key="why-7">Computer & Science Labs</h5>
+                        <p data-key="why-7-desc">Fully equipped labs for practical learning and hands-on experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="800">
+                    <div class="why-choose-card">
+                        <div class="wc-icon"><i class="fas fa-home"></i></div>
+                        <h5 data-key="why-8">Hostel Facilities</h5>
+                        <p data-key="why-8-desc">Safe, comfortable hostel with nutritious meals, study support, and 24/7 supervision.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0" data-aos="fade-up">
+                    <div class="footer-logo">
+                        <img src="/public/TGCI LOGO.png" alt="School Logo">
+                        <span>The Growth Career Institute</span>
+                    </div>
+                    <p data-key="footer-desc">Providing quality education and nurturing young minds for a brighter future.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0" data-aos="fade-up" data-aos-delay="100">
+                    <h4 data-key="footer-quick-links">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> <span data-key="nav-home">Home</span></a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> <span data-key="nav-about">About Us</span></a></li>
+                        <li><a href="academics.html"><i class="fas fa-chevron-right"></i> <span data-key="nav-academics">Academics</span></a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> <span data-key="nav-contact">Contact Us</span></a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4 mb-md-0" data-aos="fade-up" data-aos-delay="200">
+                    <h4 data-key="footer-contact">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-key="contact-address">Badanpur, Baliya Nawabganj,Malda, West Bengal 732128</span></li>
+                        <li><i class="fas fa-phone"></i> <span data-key="contact-phone">+91 9046242537</span></li>
+                        <li><i class="fas fa-envelope"></i> <span data-key="contact-email">growthcareerinstitute@gmail.com</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <h4 data-key="footer-newsletter">Newsletter</h4>
+                    <p data-key="footer-newsletter-desc">Subscribe to get the latest updates.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" data-key="footer-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p data-key="footer-rights">&copy; 2026 The Growth Career Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCROLL TO TOP ===== -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- ===== WHATSAPP FLOATING ===== -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/15551234567" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- ===== STICKY SOCIAL ===== -->
+    <div class="sticky-social">
+        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox-overlay" id="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <img src="" alt="Gallery Image">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

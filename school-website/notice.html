@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice Board - The Growth Career Institute</title>
+    <meta name="description" content="Stay updated with the latest notices and announcements from The Growth Career Institute.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏫</text></svg>">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader">
+            <div class="school-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>The Growth Career Institute</h3>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <div class="top-bar d-none d-md-block">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> +91 9046242537</span>
+                        <span><i class="fas fa-envelope"></i> growthcareerinatitute@gmail.com</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Badapur,Baliya Nawabganj,Malda,West Bengal</span>
+                    </div>
+                </div>
+                <div class="col-md-5 text-end">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg main-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://picsum.photos/seed/logo/100/100" alt="School Logo" class="logo-img">
+                <div class="school-name">The Growth Career Institute<small>Excellence in Education</small></div>
+            </a>
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-2" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
+                <div class="language-switcher me-2 d-none d-md-flex">
+                    <button class="lang-btn active" data-lang="en" onclick="translatePage('en')" data-key="lang-en">EN</button>
+                    <button class="lang-btn" data-lang="bn" onclick="translatePage('bn')" data-key="lang-bn">BN</button>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><i class="fas fa-bars"></i></button>
+            </div>
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-key="nav-home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-key="nav-about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="academics.html" data-key="nav-academics">Academics</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="notice.html" data-key="nav-notice">Notice</a></li>
+                    <li class="nav-item"><a class="nav-link" href="teachers.html" data-key="nav-teachers">Teachers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html" data-key="nav-gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-key="nav-contact">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link admission-btn" href="contact.html" data-key="admission-btn">Admission Open</a></li>
+                </ul>
+                <div class="language-switcher d-md-none mt-2 justify-content-center">
+                    <button class="lang-btn active" data-lang="en" onclick="translatePage('en')" data-key="lang-en">EN</button>
+                    <button class="lang-btn" data-lang="bn" onclick="translatePage('bn')" data-key="lang-bn">BN</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1 data-key="notice-title">Notice Board</h1>
+            <div class="breadcrumb-custom" data-key="notice-breadcrumb">Home / Notice</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <!-- Search & Filter -->
+            <div class="notice-search" data-aos="fade-up">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="noticeSearch" data-key="search-notice" placeholder="Search notices...">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="notice-categories justify-content-md-end">
+                            <span class="category-badge active" data-category="all" data-key="all">All</span>
+                            <span class="category-badge" data-category="academic" data-key="academic">Academic</span>
+                            <span class="category-badge" data-category="exam" data-key="exam">Exam</span>
+                            <span class="category-badge" data-category="event" data-key="event">Event</span>
+                            <span class="category-badge" data-category="holiday" data-key="holiday">Holiday</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notice Items -->
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="notice-item" data-category="event" data-aos="fade-up">
+                        <span class="notice-badge">Event</span>
+                        <h5 data-key="notice-1">Annual Sports Day - December 15th</h5>
+                        <div class="notice-meta">
+                            <span><i class="fas fa-calendar-alt me-1"></i> December 1, 2026</span>
+                            <span><i class="fas fa-user me-1"></i> Sports Committee</span>
+                        </div>
+                        <p data-key="notice-1-desc">Get ready for the most anticipated event of the year! Annual Sports Day will be held on December 15th. All parents are cordially invited.</p>
+                        <button class="download-btn mt-2"><i class="fas fa-download me-2"></i>Attachment</button>
+                    </div>
+
+                    <div class="notice-item" data-category="academic" data-aos="fade-up" data-aos-delay="100">
+                        <span class="notice-badge">Academic</span>
+                        <h5 data-key="notice-2">Parent-Teacher Meeting Schedule</h5>
+                        <div class="notice-meta">
+                            <span><i class="fas fa-calendar-alt me-1"></i> November 25, 2026</span>
+                            <span><i class="fas fa-user me-1"></i> Academic Office</span>
+                        </div>
+                        <p data-key="notice-2-desc">PTM scheduled for next month. Check your child's progress and meet with subject teachers.</p>
+                        <button class="download-btn mt-2"><i class="fas fa-download me-2"></i>Schedule PDF</button>
+                    </div>
+
+                    <div class="notice-item" data-category="holiday" data-aos="fade-up" data-aos-delay="200">
+                        <span class="notice-badge">Holiday</span>
+                        <h5 data-key="notice-3">Winter Vacation Notice</h5>
+                        <div class="notice-meta">
+                            <span><i class="fas fa-calendar-alt me-1"></i> November 20, 2026</span>
+                            <span><i class="fas fa-user me-1"></i> Administration</span>
+                        </div>
+                        <p data-key="notice-3-desc">School will remain closed from December 25th to January 5th for winter vacation.</p>
+                        <button class="download-btn mt-2"><i class="fas fa-download me-2"></i>Holiday List</button>
+                    </div>
+
+                    <div class="notice-item" data-category="exam" data-aos="fade-up" data-aos-delay="300">
+                        <span class="notice-badge">Exam</span>
+                        <h5>Final Exam Schedule Published</h5>
+                        <div class="notice-meta">
+                            <span><i class="fas fa-calendar-alt me-1"></i> November 15, 2026</span>
+                            <span><i class="fas fa-user me-1"></i> Examination Department</span>
+                        </div>
+                        <p>The final examination schedule for all classes has been published. Please check the Academics page for details.</p>
+                        <button class="download-btn mt-2"><i class="fas fa-download me-2"></i>Exam Schedule</button>
+                    </div>
+
+                    <div class="notice-item" data-category="academic" data-aos="fade-up" data-aos-delay="400">
+                        <span class="notice-badge">Academic</span>
+                        <h5>New Session Registration Open</h5>
+                        <div class="notice-meta">
+                            <span><i class="fas fa-calendar-alt me-1"></i> November 10, 2026</span>
+                            <span><i class="fas fa-user me-1"></i> Admission Office</span>
+                        </div>
+                        <p>Registration for the 2027 academic session is now open. Early bird discounts available until December 31st.</p>
+                        <button class="download-btn mt-2"><i class="fas fa-download me-2"></i>Registration Form</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0" data-aos="fade-up">
+                    <div class="footer-logo">
+                        <img src="https://picsum.photos/seed/logo/100/100" alt="School Logo">
+                        <span>Standard School</span>
+                    </div>
+                    <p data-key="footer-desc">Providing quality education and nurturing young minds for a brighter future.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0" data-aos="fade-up" data-aos-delay="100">
+                    <h4 data-key="footer-quick-links">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="notice.html"><i class="fas fa-chevron-right"></i> Notice</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4 mb-md-0" data-aos="fade-up" data-aos-delay="200">
+                    <h4 data-key="footer-contact">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-key="contact-address">123 Education Lane</span></li>
+                        <li><i class="fas fa-phone"></i> <span data-key="contact-phone">+1 (555) 123-4567</span></li>
+                        <li><i class="fas fa-envelope"></i> <span data-key="contact-email">info@schoolexample.com</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <h4 data-key="footer-newsletter">Newsletter</h4>
+                    <p data-key="footer-newsletter-desc">Subscribe to get the latest updates.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" data-key="footer-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p data-key="footer-rights">&copy; 2026 The Growth Career Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <div class="whatsapp-float"><a href="https://wa.me/15551234567" target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+    <div class="sticky-social">
+        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+    </div>
+    <div class="lightbox-overlay" id="lightbox"><button class="lightbox-close">&times;</button><img src="" alt="Gallery Image"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
